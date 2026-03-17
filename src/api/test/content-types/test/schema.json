@@ -1,0 +1,74 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tests",
+  "info": {
+    "singularName": "test",
+    "pluralName": "tests",
+    "displayName": "Test"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "boolean": {
+      "type": "boolean"
+    },
+    "richText": {
+      "type": "blocks"
+    },
+    "json": {
+      "type": "json"
+    },
+    "number": {
+      "type": "integer"
+    },
+    "email": {
+      "type": "email"
+    },
+    "date": {
+      "type": "date"
+    },
+    "password": {
+      "type": "password"
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "enum": {
+      "type": "enumeration",
+      "enum": [
+        "HOT",
+        "COLD",
+        "AVERAGE"
+      ]
+    },
+    "admin_users": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "admin::user"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": ""
+    },
+    "markdown": {
+      "type": "richtext"
+    },
+    "link": {
+      "type": "component",
+      "component": "shared.logo-link",
+      "repeatable": false
+    }
+  }
+}
