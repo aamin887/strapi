@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_blocks_section_headings",
+  "info": {
+    "displayName": "section heading"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "subHeading": {
+      "type": "text"
+    },
+    "anchorLink": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

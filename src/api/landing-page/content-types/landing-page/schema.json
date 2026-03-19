@@ -16,6 +16,19 @@
     },
     "description": {
       "type": "text"
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.hero",
+        "blocks.section-heading",
+        "blocks.card-grid",
+        "blocks.content-with-image",
+        "blocks.person-content",
+        "blocks.markdown",
+        "blocks.faqs",
+        "blocks.newsletter"
+      ]
     }
   }
 }
