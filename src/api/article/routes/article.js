@@ -9,7 +9,7 @@ const { createCoreRouter } = require("@strapi/strapi").factories;
 module.exports = createCoreRouter("api::article.article", {
   config: {
     find: {
-      middilewares: ["api::article.article-populate"],
+      middlewares: ["api::article.article-populate"],
     },
   },
 });

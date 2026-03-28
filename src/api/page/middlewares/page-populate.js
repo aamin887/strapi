@@ -43,6 +43,7 @@ const populate = {
         },
       },
       "blocks.newsletter": true,
+      "layout.header": true,
     },
   },
 };

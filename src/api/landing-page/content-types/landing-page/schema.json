@@ -27,7 +27,8 @@
         "blocks.person-content",
         "blocks.markdown",
         "blocks.faqs",
-        "blocks.newsletter"
+        "blocks.newsletter",
+        "blocks.featured-articles"
       ]
     }
   }
